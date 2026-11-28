@@ -4,7 +4,7 @@
 
 Application Development student at the University of Mpumalanga , with hands-on experience building REST APIs, microservices, full-stack web apps and mobile applications. I also hold a Higher Certificate in ICT: User Support (NQF Level 5, awarded May 2024).
 
-I've completed the **FNB App Academy (Full-Stack Development)** and **WeThinkCode's GenAI for Software Engineers** programme, and I'm actively building my skills toward AI-powered software development.
+I've completed the **FNB App Academy (Full-Stack Development)** and **WeThinkCode's GenAI for Software Engineers** programme, and also enrolled at **WeThinkCode  Upskill Programme in Mobile Development using flutter**, I'm actively building my skills toward AI-powered software development at **Kayise IT building AI Agent using Microsoft Foundry(Azuer AI-103)** 
 
 ---
 
